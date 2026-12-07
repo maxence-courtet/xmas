@@ -298,6 +298,109 @@ input[type=text]:focus,input[type=email]:focus{outline:0;border-color:var(--gold
 .host h3{font-family:var(--serif);font-size:28px;color:var(--gold)}
 .host ul{margin:6px 0;padding-left:20px}
 </style>
+<section class="scene" data-type="ask" data-id="bring" data-nav="both" data-flow="1" aria-label="Contribution">
+  <div class="inner">
+    <span class="emoji-hero a" style="--i:0">🧺</span>
+    <h2 class="big-q a" style="--i:1" data-t="f_bring"></h2>
+    <p class="help a" style="--i:2" data-t="f_bring_h"></p>
+    <div class="chips a" style="--i:3" role="radiogroup" data-ta="f_bring">
+      <label class="chip"><input type="radio" name="bring" value="starters"><span data-t="b_starters"></span></label>
+      <label class="chip"><input type="radio" name="bring" value="drinks"><span data-t="b_drinks"></span></label>
+      <label class="chip"><input type="radio" name="bring" value="dessert"><span data-t="b_dessert"></span></label>
+    </div>
+    <div class="field a" style="--i:4"><label for="fBringDetail" data-t="f_bring_detail"></label><input id="fBringDetail" type="text" data-tp="f_bring_ph"></div>
+    <p class="err" role="alert"></p>
+  </div>
+</section>
+
+<section class="scene" data-type="ask" data-id="gift" data-nav="both" data-flow="1" aria-label="Cadeaux">
+  <div class="inner">
+    <span class="emoji-hero a" style="--i:0">🎁</span>
+    <h2 class="big-q a" style="--i:1" data-t="f_gift"></h2>
+    <p class="help a" style="--i:2" data-t="f_gift_h"></p>
+    <div class="chips a" style="--i:3" role="radiogroup" data-ta="f_gift">
+      <label class="chip"><input type="radio" name="giftTheme" value="yes"><span data-t="yes_theme"></span></label>
+      <label class="chip"><input type="radio" name="giftTheme" value="no"><span data-t="no_free"></span></label>
+    </div>
+    <div class="sub-panel" id="giftPanel" hidden>
+      <p class="help" data-t="f_vote_h"></p>
+      <div class="chips" role="radiogroup" data-ta="f_gift">
+        <label class="chip"><input type="radio" name="giftOpt" value="g_cozy"><span data-t="g_cozy"></span></label>
+        <label class="chip"><input type="radio" name="giftOpt" value="g_diy"><span data-t="g_diy"></span></label>
+        <label class="chip"><input type="radio" name="giftOpt" value="g_food"><span data-t="g_food"></span></label>
+        <label class="chip"><input type="radio" name="giftOpt" value="g_funny"><span data-t="g_funny"></span></label>
+        <label class="chip"><input type="radio" name="giftOpt" value="g_second"><span data-t="g_second"></span></label>
+      </div>
+      <div class="field" style="margin-bottom:0"><label for="fGiftOwn" data-t="f_own"></label><input id="fGiftOwn" type="text" data-tp="gift_own_ph"></div>
+    </div>
+    <p class="err" role="alert"></p>
+  </div>
+</section>
+
+<section class="scene" data-type="ask" data-id="dress" data-nav="both" data-flow="1" aria-label="Tenue">
+  <div class="inner">
+    <span class="emoji-hero a" style="--i:0">👗</span>
+    <h2 class="big-q a" style="--i:1" data-t="f_dress"></h2>
+    <p class="help a" style="--i:2" data-t="f_dress_h"></p>
+    <div class="chips a" style="--i:3" role="radiogroup" data-ta="f_dress">
+      <label class="chip"><input type="radio" name="dressTheme" value="yes"><span data-t="yes_dress"></span></label>
+      <label class="chip"><input type="radio" name="dressTheme" value="no"><span data-t="no_dress"></span></label>
+    </div>
+    <div class="sub-panel" id="dressPanel" hidden>
+      <p class="help" data-t="f_vote_h"></p>
+      <div class="chips" role="radiogroup" data-ta="f_dress">
+        <label class="chip"><input type="radio" name="dressOpt" value="d_ugly"><span data-t="d_ugly"></span></label>
+        <label class="chip"><input type="radio" name="dressOpt" value="d_redgreen"><span data-t="d_redgreen"></span></label>
+        <label class="chip"><input type="radio" name="dressOpt" value="d_pj"><span data-t="d_pj"></span></label>
+        <label class="chip"><input type="radio" name="dressOpt" value="d_glitter"><span data-t="d_glitter"></span></label>
+      </div>
+      <div class="field" style="margin-bottom:0"><label for="fDressOwn" data-t="f_own"></label><input id="fDressOwn" type="text" data-tp="dress_own_ph"></div>
+    </div>
+    <p class="err" role="alert"></p>
+  </div>
+</section>
+
+<section class="scene" data-type="ask" data-id="game" data-nav="both" data-flow="1" aria-label="Jeu">
+  <div class="inner">
+    <span class="emoji-hero a" style="--i:0">🎲</span>
+    <h2 class="big-q a" style="--i:1" data-t="f_game"></h2>
+    <p class="help a" style="--i:2" data-t="f_game_h"></p>
+    <div class="chips a" style="--i:3" role="radiogroup" data-ta="f_game">
+      <label class="chip"><input type="radio" name="game" value="j_work"><span data-t="j_work"></span></label>
+      <label class="chip"><input type="radio" name="game" value="j_conspi"><span data-t="j_conspi"></span></label>
+      <label class="chip"><input type="radio" name="game" value="j_blind"><span data-t="j_blind"></span></label>
+      <label class="chip"><input type="radio" name="game" value="j_truth"><span data-t="j_truth"></span></label>
+      <label class="chip"><input type="radio" name="game" value="j_none"><span data-t="j_none"></span></label>
+    </div>
+    <div class="field a" style="--i:4"><label for="fGameOwn" data-t="f_game_own"></label><input id="fGameOwn" type="text" data-tp="game_own_ph"></div>
+  </div>
+</section>
+
+<style>
+.recap{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px;text-align:left}
+.recap li{display:flex;gap:12px;align-items:center;padding:11px 14px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(232,199,119,.3);min-width:0}
+.recap li>span:first-child{font-size:22px;flex:none}
+.recap small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.recap b{display:block;font-weight:500;overflow-wrap:anywhere}
+.scene.active .recap li{animation:rise .6s both;animation-delay:calc(var(--k)*.09s + .3s)}
+.fallback{display:grid;gap:10px;margin-top:12px}
+.fallback .wa{background:#1f8f4e;border-color:#1f8f4e}
+</style>
+<section class="scene" data-type="ask" data-id="recap" data-nav="back" data-flow="1" aria-label="Récapitulatif">
+  <div class="inner">
+    <h2 class="script a" style="--i:0;font-size:clamp(46px,13vw,62px)" data-t="sc_recap_h"></h2>
+    <ul class="recap" id="recap"></ul>
+    <p class="err" id="sendMsg" role="alert"></p>
+    <button class="gold-btn" id="sendBtn" type="button" style="width:100%;margin-top:8px" data-t="submit"></button>
+    <div class="fallback" id="fallback" hidden>
+      <a class="gold-btn" id="mailBtn" href="#" data-t="send_mail"></a>
+      <a class="ghost wa" id="waBtn" href="#" target="_blank" rel="noopener" data-t="send_wa" style="display:flex;align-items:center;justify-content:center;text-decoration:none"></a>
+      <button class="ghost" id="copyBtn" type="button" data-t="send_copy"></button>
+      <button class="link" id="toDrawBtn" type="button" data-t="to_draw"></button>
+    </div>
+  </div>
+</section>
+
 <section class="scene draw" data-nav="back" data-flow="1" data-id="draw" aria-label="Secret Santa">
   <div class="inner">
     <h2 class="script a" style="--i:0;font-size:clamp(46px,13vw,64px)" data-t="s_title"></h2>
@@ -344,21 +447,31 @@ var $=function(s){return document.querySelector(s)},$$=function(s){return Array.
 var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 /* ===== Event details (edit here) ===== */
-var CONFIG={date:new Date(2026,11,19,19,0,0),budget:"CHF 20"};
+/* formUrl: paste your Formspree endpoint, e.g. "https://formspree.io/f/abcdwxyz". Each answer then lands in your inbox automatically.
+   Empty = guests send their answers themselves by e-mail to hostEmail, or by WhatsApp (to hostPhone if set, otherwise they pick the contact). */
+var CONFIG={date:new Date(2026,11,19,19,0,0),budget:"CHF 20",formUrl:"https://formspree.io/f/xkjbndnv",hostEmail:"maxence.courtet@hotmail.com",hostPhone:""};
 
 /* ===== Translations ===== */
 var T={
 fr:{
 title:"Dîner de Noël",doc_title:"Invitation Dîner de Noël",eyebrow:"Invitation personnelle",
 sub_anon:"Bonne bouffe, Secret Santa et jeux douteux. Chez Max, le samedi 19 décembre.",
-sub_named:"{n}, Max t'invite à son dîner de Noël, le samedi 19 décembre. Ton tirage Secret Santa t'attend à la fin.",
+sub_named:"{n}, Max t'invite à son dîner de Noël, le samedi 19 décembre. Quelques questions, puis ton tirage Secret Santa.",
 tree_aria:"Un sapin de Noël décoré",cd_d:"jours",cd_h:"heures",cd_m:"min",cd_s:"sec",
 cover_btn:"Ouvrir mon invitation",opening:"Ouverture…",link_game:"Un petit jeu en attendant",next:"Suivant",back:"Retour",
 code_none:"Ouvre cette page avec le lien perso que Max t'a envoyé.",
 code_bad:"Ce lien ne marche pas. Vérifie que tu l'as copié en entier, ou demande-le à nouveau à Max.",code_nodraw:"Le tirage n'est pas encore en ligne. Réessaie un peu plus tard.",code_err:"Impossible de charger l'invitation. Vérifie ta connexion et réessaie.",code_nocrypto:"Ce navigateur ne peut pas ouvrir l'invitation. Essaie avec Safari ou Chrome à jour.",
 sc_date_h:"Note ça dans ton agenda",mon:"DÉCEMBRE",wd:"Samedi",at:"19h00",sc_date_p:"Chez Max, à 19h. Tu connais le chemin.",
 sc_menu_h:"Au menu",chef_aria:"Un chef cuisinier moustachu et agité, qui jongle avec des légumes",chef_t:"Plat principal : Max aux fourneaux",chef_p:"Ne lui parle pas pendant qu'il goûte la sauce.",
-sc_pot_h:"Et toi, tu ramènes quoi ?",sc_pot_p:"Max gère le plat principal. Toi, tu ramènes une entrée, une boisson ou un dessert. Dis-lui ce que tu prévois.",b_starters:"Entrées",b_drinks:"Boissons",b_dessert:"Dessert",
+sc_pot_h:"Et toi, tu ramènes quoi ?",sc_pot_p:"Max gère le plat principal. Toi, tu ramènes une entrée, une boisson ou un dessert. Tu choisis juste après.",b_starters:"Entrées",b_drinks:"Boissons",b_dessert:"Dessert",
+f_bring:"Tu ramènes quoi ?",f_bring_h:"Entrée, boisson ou dessert. Le plat principal, c'est Max.",f_bring_detail:"Tu prévois quoi, précisément ? (facultatif)",f_bring_ph:"ex. une bûche, du vin chaud, des mini-quiches",
+f_gift:"Un thème pour les cadeaux ?",f_gift_h:"Pour pimenter le Secret Santa, on peut imposer un thème.",yes_theme:"Oui, un thème",no_free:"Non, chacun fait ce qu'il veut",f_vote_h:"Vote pour un thème, ou balance ton idée.",
+g_cozy:"Cocooning d'hiver",g_diy:"Fait main",g_food:"À manger ou à boire",g_funny:"Le plus absurde possible",g_second:"Seconde main",f_own:"Ou ton idée",gift_own_ph:"ex. Tout doit être rouge",
+f_dress:"Et pour la tenue ?",f_dress_h:"On se met sur son 31 ou on reste en jogging ?",yes_dress:"Oui, on joue le jeu",no_dress:"Non, je viens comme je suis",d_ugly:"Pull de Noël hideux",d_redgreen:"Rouge et vert",d_pj:"Pyjama de Noël",d_glitter:"Or et paillettes",dress_own_ph:"ex. Le film de Noël de ton choix",
+f_game:"Et comme jeu ?",f_game_h:"On veut jouer après le dîner. Vote, ou propose mieux.",j_work:"Explique ton métier (5 min chacun)",j_conspi:"Théorie du complot (5 min chacun)",j_blind:"Blind test de Noël",j_truth:"Deux vérités, un mensonge",j_none:"Je passe mon tour",f_game_own:"Ou propose autre chose",game_own_ph:"ex. Karaoké de Noël",
+sc_recap_h:"On vérifie tout ça",submit:"Envoyer mes réponses",sending:"Envoi…",rc_name:"Nom",rc_bring:"Tu apportes",rc_gift:"Thème cadeaux",rc_dress:"Thème de tenue",rc_game:"Jeu",rc_no:"non",rc_none:"à décider ensemble",rc_nogame:"pas de vote",
+e_bring:"Entrée, boisson ou dessert : il faut choisir.",e_gift:"Dis-nous oui ou non pour le thème cadeau.",e_dress:"Dis-nous oui ou non pour le thème de tenue.",
+send_fail:"L'envoi automatique n'a pas marché. Envoie tes réponses à Max avec un des boutons ci-dessous.",send_manual:"Dernière étape : envoie tes réponses à Max avec un des boutons ci-dessous.",send_mail:"Envoyer par e-mail",send_wa:"Envoyer par WhatsApp",send_copy:"Copier mes réponses",copied:"Copié ✓",to_draw:"C'est envoyé, voir mon tirage",already:"Tu as déjà répondu. Tu peux modifier tes réponses et les renvoyer.",sum_title:"Réponse au dîner de Noël",
 rsvp_title:"Alors, tu viens ?",q:"On compte sur toi, non ?",yes:"Évidemment, je viens",no:"Non",no_aria:"Non (ce bouton s'enfuit)",hint:"Allez, essaie d'appuyer sur Non.",hint_n:"Esquives du bouton Non : {n}",yay:"Je savais que je pouvais compter sur toi.",
 taunts:["Raté.","Trop lent.","Pas si vite.","Même pas en rêve.","Il est rapide, hein ?","Tu fatigues déjà ?","Bien tenté.","Le bouton Non a pris la fuite.","Encore ? Sérieusement ?","Appuie sur Oui, ça ira plus vite."],
 s_title:"Ton Secret Santa",s_sub:"Une seule personne sait ce qu'il y a dans cette enveloppe : toi.",s_open:"Ouvrir l'enveloppe",s_for:"Tu offres un cadeau à",
@@ -368,14 +481,22 @@ g_title:"Attrape les cadeaux",g_sub:"Touche les cadeaux et les étoiles avant qu
 en:{
 title:"Christmas Dinner",doc_title:"Christmas Dinner Invitation",eyebrow:"Personal invitation",
 sub_anon:"Good food, a Secret Santa and questionable games. At Max's, Saturday 19 December.",
-sub_named:"{n}, Max invites you to his Christmas dinner on Saturday 19 December. Your Secret Santa draw is waiting at the end.",
+sub_named:"{n}, Max invites you to his Christmas dinner on Saturday 19 December. A few questions, then your Secret Santa draw.",
 tree_aria:"A decorated Christmas tree",cd_d:"days",cd_h:"hours",cd_m:"min",cd_s:"sec",
 cover_btn:"Open my invitation",opening:"Opening…",link_game:"A quick game while you wait",next:"Next",back:"Back",
 code_none:"Open this page with the personal link Max sent you.",
 code_bad:"This link doesn't work. Check that you copied all of it, or ask Max to send it again.",code_nodraw:"The draw is not online yet. Try again a bit later.",code_err:"Could not load the invitation. Check your connection and try again.",code_nocrypto:"This browser cannot open the invitation. Try an up-to-date Safari or Chrome.",
 sc_date_h:"Put it in your calendar",mon:"DECEMBER",wd:"Saturday",at:"7:00 pm",sc_date_p:"At Max's, 7 pm. You know the way.",
 sc_menu_h:"The menu",chef_aria:"A wild-eyed, mustachioed chef juggling vegetables",chef_t:"Main course: Max at the stove",chef_p:"Don't talk to him while he tastes the sauce.",
-sc_pot_h:"So, what are you bringing?",sc_pot_p:"Max handles the main course. You bring a starter, a drink or a dessert. Tell him what you're planning.",b_starters:"Starters",b_drinks:"Drinks",b_dessert:"Dessert",
+sc_pot_h:"So, what are you bringing?",sc_pot_p:"Max handles the main course. You bring a starter, a drink or a dessert. You pick right after.",b_starters:"Starters",b_drinks:"Drinks",b_dessert:"Dessert",
+f_bring:"What are you bringing?",f_bring_h:"Starter, drink or dessert. The main course is Max's.",f_bring_detail:"What exactly? (optional)",f_bring_ph:"e.g. yule log, mulled wine, mini quiches",
+f_gift:"A theme for the gifts?",f_gift_h:"To spice up the Secret Santa, we can set a theme.",yes_theme:"Yes, a theme",no_free:"No, everyone does their own thing",f_vote_h:"Vote for one, or throw in your own idea.",
+g_cozy:"Cozy winter",g_diy:"Handmade",g_food:"Edible or drinkable",g_funny:"As absurd as possible",g_second:"Second-hand treasure",f_own:"Or your own idea",gift_own_ph:"e.g. Everything must be red",
+f_dress:"And the outfit?",f_dress_h:"Do we dress up, or stay in sweatpants?",yes_dress:"Yes, let's play along",no_dress:"No, come as you are",d_ugly:"Hideous Christmas sweater",d_redgreen:"Red and green",d_pj:"Christmas pyjamas",d_glitter:"Glitter and gold",dress_own_ph:"e.g. Your favourite Christmas movie",
+f_game:"And for the game?",f_game_h:"We want to play after dinner. Vote, or pitch something better.",j_work:"Explain your job (5 min each)",j_conspi:"Conspiracy theory (5 min each)",j_blind:"Christmas song blind test",j_truth:"Two truths and a lie",j_none:"I'll sit this one out",f_game_own:"Or propose something else",game_own_ph:"e.g. Christmas karaoke",
+sc_recap_h:"Let's check everything",submit:"Send my answers",sending:"Sending…",rc_name:"Name",rc_bring:"You bring",rc_gift:"Gift theme",rc_dress:"Dress theme",rc_game:"Game",rc_no:"no",rc_none:"to be decided",rc_nogame:"no vote",
+e_bring:"Please choose starters, drinks or dessert.",e_gift:"Please say yes or no to the gift theme.",e_dress:"Please say yes or no to the dress theme.",
+send_fail:"Automatic sending didn't work. Send your answers to Max with one of the buttons below.",send_manual:"Last step: send your answers to Max with one of the buttons below.",send_mail:"Send by e-mail",send_wa:"Send by WhatsApp",send_copy:"Copy my answers",copied:"Copied ✓",to_draw:"Sent, show my draw",already:"You already replied. You can change your answers and send them again.",
 rsvp_title:"So, are you coming?",q:"We're counting on you, right?",yes:"Of course I'm coming",no:"No",no_aria:"No (this button runs away)",hint:"Go on, try pressing No.",hint_n:"No-button escapes: {n}",yay:"Knew I could count on you.",
 taunts:["Missed.","Too slow.","Not so fast.","Not a chance.","Quick one, isn't it?","Tired already?","Good try.","The No button has fled.","Again? Seriously?","Press Yes, it'll be quicker."],
 s_title:"Your Secret Santa",s_sub:"Only one person knows what's in this envelope: you.",s_open:"Open the envelope",s_for:"You give a gift to",
@@ -387,7 +508,7 @@ function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(_){}}
 var lang=lsGet("xmas26.lang")==="en"?"en":"fr";
 function t(k,v,l){var s=T[l||lang][k];if(s===undefined)s=T.fr[k];if(typeof s!=="string")return s;if(v){for(var x in v)s=s.split("{"+x+"}").join(v[x]);}return s;}
 
-var me=null,coverState="loading",coverErr="",opened=false;
+var me=null,coverState="loading",coverErr="",opened=false,sendState="";
 function applyLang(){
  document.documentElement.lang=lang;document.title=t("doc_title");
  $$("[data-t]").forEach(function(e){e.textContent=t(e.getAttribute("data-t"));});
@@ -396,6 +517,8 @@ function applyLang(){
  $("#langBtn").textContent=lang==="fr"?"EN":"FR";$("#langBtn").setAttribute("aria-label",lang==="fr"?"Switch to English":"Passer en français");
  $("#backBtn").setAttribute("aria-label",t("back"));
  renderCover();setHint();gameIdle();
+ if(scenes[cur]&&scenes[cur].getAttribute("data-id")==="recap")buildRecap();
+ if(sendState)$("#sendMsg").textContent=sendState==="done"?"":t(sendState);
  if(opened&&me)$("#santaResult").textContent=t("s_ok",{n:me.from,r:me.to,b:CONFIG.budget});
 }
 $("#langBtn").addEventListener("click",function(){lang=lang==="fr"?"en":"fr";lsSet("xmas26.lang",lang);applyLang();});
@@ -470,7 +593,7 @@ function renderCover(){
 async function tryCode(code,fromLink){
  coverState="loading";coverErr="";renderCover();
  var s=await unlock(code);
- if(s==="ok"){coverState="ready";renderCover();return;}
+ if(s==="ok"){coverState="ready";renderCover();restoreAnswers();return;}
  coverState="code";coverErr="code_"+s;
  if(s==="bad"&&!norm(location.hash))coverErr="code_none"; /* no link, or a stale code from an older draw */
  renderCover();
@@ -493,16 +616,25 @@ function show(i){
  autoMs=(!reduce&&sc.getAttribute("data-type")==="movie")?parseInt(sc.getAttribute("data-auto"),10):0;
  setSeg();lastTs=performance.now();
  if(sc.getAttribute("data-id")==="rsvp")resetNo();
+ if(sc.getAttribute("data-id")==="recap")buildRecap();
 }
 function go(i,noHist){if(i<0||i>=scenes.length||i===cur)return;if(i>0&&!me&&scenes[i].getAttribute("data-id")!=="play")return;if(cur>=0&&!noHist)hist.push(cur);show(i);}
 function goId(id){var i=idxOf(id);if(i>=0)go(i);}
 function back(){if(hist.length){show(hist.pop());}else if(cur>0)show(cur-1);}
-function next(){go(cur+1);}
+function val(name){var r=document.querySelector('input[name="'+name+'"]:checked');return r?r.value:"";}
+function validate(id){
+ if(id==="bring"&&!val("bring"))return "e_bring";
+ if(id==="gift"&&!val("giftTheme"))return "e_gift";
+ if(id==="dress"&&!val("dressTheme"))return "e_dress";
+ return null;}
+function next(){var sc=scenes[cur],err=sc.querySelector(".err"),bad=validate(sc.getAttribute("data-id"));
+ if(bad){if(err)err.textContent=t(bad);return;}if(err)err.textContent="";go(cur+1);}
 $("#nextBtn").addEventListener("click",next);
 $("#backBtn").addEventListener("click",back);
 $("#startBtn").addEventListener("click",function(){if(!me)return;var r=this.getBoundingClientRect();Confetti.burst(r.left+r.width/2,r.top+r.height/2,90);go(1);});
 $$("[data-goto]").forEach(function(b){b.addEventListener("click",function(){goId(b.getAttribute("data-goto"));});});
 document.addEventListener("keydown",function(e){
+ if(e.target&&e.target.tagName==="INPUT"&&e.target.type==="text"&&e.key==="Enter"){e.preventDefault();next();return;}
  if(e.target&&(e.target.tagName==="INPUT"||e.target.tagName==="TEXTAREA"))return;
  if(e.key==="ArrowRight"&&document.body.getAttribute("data-nav")==="both")next();
  if(e.key==="ArrowLeft"&&document.body.getAttribute("data-nav")!=="none")back();});
@@ -517,7 +649,8 @@ app.addEventListener("touchstart",function(e){var p=e.changedTouches[0];sx=p.cli
 app.addEventListener("touchend",function(e){var p=e.changedTouches[0],dx=p.clientX-sx,dy=p.clientY-sy;
  var sc=scenes[cur];if(!sc||sc.getAttribute("data-type")!=="movie")return;
  if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5&&Date.now()-st<700){if(dx<0)next();else back();}},{passive:true});
-document.addEventListener("focusin",function(e){if(e.target.tagName==="INPUT"){document.body.classList.add("kb");setTimeout(function(){try{e.target.scrollIntoView({block:"center",behavior:"smooth"});}catch(_){}},250);}});
+var coarse=window.matchMedia&&window.matchMedia("(pointer: coarse)").matches;
+document.addEventListener("focusin",function(e){if(coarse&&e.target.tagName==="INPUT"&&e.target.type==="text"){document.body.classList.add("kb");setTimeout(function(){try{e.target.scrollIntoView({block:"center",behavior:"smooth"});}catch(_){}},250);}});
 document.addEventListener("focusout",function(e){if(e.target.tagName==="INPUT")setTimeout(function(){var a=document.activeElement;if(!(a&&a.tagName==="INPUT"))document.body.classList.remove("kb");},50);});
 
 /* ===== The No button that runs away ===== */
@@ -558,6 +691,48 @@ yes.addEventListener("click",function(){
  taunt.textContent=t("yay");setTimeout(function(){go(cur+1);},650);
 });
 })();
+
+/* ===== Answers ===== */
+function wirePanel(name,panel){$$('input[name="'+name+'"]').forEach(function(r){r.addEventListener("change",function(){panel.hidden=(val(name)!=="yes");});});}
+wirePanel("giftTheme",$("#giftPanel"));wirePanel("dressTheme",$("#dressPanel"));
+function payload(){var gy=val("giftTheme")==="yes",dy=val("dressTheme")==="yes";
+ return{bring:val("bring"),bringDetail:$("#fBringDetail").value.trim(),giftTheme:val("giftTheme"),giftOpt:gy?val("giftOpt"):"",giftOwn:gy?$("#fGiftOwn").value.trim():"",
+  dressTheme:val("dressTheme"),dressOpt:dy?val("dressOpt"):"",dressOwn:dy?$("#fDressOwn").value.trim():"",game:val("game"),gameOwn:$("#fGameOwn").value.trim()};}
+function lines(p,L){var g=function(k){return t(k,null,L)};
+ return[["👤",g("rc_name"),me?me.from:""],
+  ["🧺",g("rc_bring"),g("b_"+p.bring)+(p.bringDetail?" ("+p.bringDetail+")":"")],
+  ["🎁",g("rc_gift"),p.giftTheme==="yes"?[p.giftOpt?g(p.giftOpt):"",p.giftOwn].filter(Boolean).join(" + ")||g("rc_none"):g("rc_no")],
+  ["👗",g("rc_dress"),p.dressTheme==="yes"?[p.dressOpt?g(p.dressOpt):"",p.dressOwn].filter(Boolean).join(" + ")||g("rc_none"):g("rc_no")],
+  ["🎲",g("rc_game"),[p.game?g(p.game):"",p.gameOwn].filter(Boolean).join(" + ")||g("rc_nogame")]];}
+function summary(p){return[T.fr.sum_title+" : "+(me?me.from:"")].concat(lines(p,"fr").slice(1).map(function(r){return r[1]+" : "+r[2];})).join("\n");}
+function buildRecap(){var ul=$("#recap");ul.textContent="";
+ lines(payload(),lang).forEach(function(r,k){var li=document.createElement("li");li.style.setProperty("--k",k);
+  var e=document.createElement("span");e.textContent=r[0];var d=document.createElement("span");d.style.minWidth="0";
+  var s=document.createElement("small");s.textContent=r[1];var b=document.createElement("b");b.textContent=r[2];d.appendChild(s);d.appendChild(b);li.appendChild(e);li.appendChild(d);ul.appendChild(li);});}
+function saveAnswers(sent){if(me)lsSet("xmas26.ans",{who:me.from,p:payload(),sent:!!sent});}
+function restoreAnswers(){var a=lsGet("xmas26.ans");if(!a||!me||a.who!==me.from||!a.p)return;var p=a.p;
+ function setR(n,v){if(!v)return;var r=document.querySelector('input[name="'+n+'"][value="'+v+'"]');if(r){r.checked=true;r.dispatchEvent(new Event("change"));}}
+ setR("bring",p.bring);setR("giftTheme",p.giftTheme);setR("giftOpt",p.giftOpt);setR("dressTheme",p.dressTheme);setR("dressOpt",p.dressOpt);setR("game",p.game);
+ $("#fBringDetail").value=p.bringDetail||"";$("#fGiftOwn").value=p.giftOwn||"";$("#fDressOwn").value=p.dressOwn||"";$("#fGameOwn").value=p.gameOwn||"";
+ if(a.sent){sendState="already";$("#sendMsg").textContent=t("already");}}
+function showFallback(key){var p=payload(),txt=summary(p);sendState=key;$("#sendMsg").textContent=t(key);
+ $("#mailBtn").href="mailto:"+encodeURIComponent(CONFIG.hostEmail)+"?subject="+encodeURIComponent("Dîner de Noël : "+(me?me.from:""))+"&body="+encodeURIComponent(txt);
+ $("#mailBtn").hidden=!CONFIG.hostEmail;
+ $("#waBtn").href="https://wa.me/"+String(CONFIG.hostPhone||"").replace(/[^0-9]/g,"")+"?text="+encodeURIComponent(txt);
+ $("#sendBtn").hidden=true;$("#fallback").hidden=false;}
+$("#sendBtn").addEventListener("click",async function(){
+ var btn=this,p=payload();btn.disabled=true;btn.textContent=t("sending");saveAnswers(false);
+ if(!CONFIG.formUrl){btn.disabled=false;btn.textContent=t("submit");showFallback("send_manual");return;}
+ var ok=false;
+ try{var body={name:me?me.from:"",_subject:"Dîner de Noël : "+(me?me.from:"")};lines(p,"fr").slice(1).forEach(function(r){body[r[1]]=r[2];});
+  var r=await withTimeout(fetch(CONFIG.formUrl,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(body)}),12000);ok=r.ok;}catch(_){ok=false;}
+ btn.disabled=false;btn.textContent=t("submit");
+ if(ok){saveAnswers(true);sendState="done";$("#sendMsg").textContent="";go(cur+1);}else showFallback("send_fail");});
+["mailBtn","waBtn"].forEach(function(id){$("#"+id).addEventListener("click",function(){saveAnswers(true);});});
+$("#copyBtn").addEventListener("click",function(){var b=this,txt=summary(payload());
+ try{if(navigator.clipboard)navigator.clipboard.writeText(txt).catch(function(){});}catch(_){}
+ saveAnswers(true);b.textContent=t("copied");setTimeout(function(){b.textContent=t("send_copy");},2000);});
+$("#toDrawBtn").addEventListener("click",function(){saveAnswers(true);go(cur+1);});
 
 /* ===== Envelope ===== */
 var env=$("#envelope");
